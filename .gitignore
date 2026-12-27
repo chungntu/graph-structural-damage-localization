@@ -1,0 +1,8 @@
+*
+!*/
+!src/**/*.py
+!scripts/*.py
+!tests/*.py
+!/.gitignore
+!/README.md
+!/requirements.txt
